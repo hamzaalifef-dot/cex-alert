@@ -1,3 +1,2 @@
 SGRAASU509032G03	£5400	Asus GeForce RTX 5090 ROG Astral OC Edition 32GB GDDR7	North Finchley
 SGRANVI509032G01	£5170	NVIDIA GeForce RTX 5090 Founders Edition 32GB GDDR7	Denton, Crystal Peaks, Bootle, Chatham
-SGRAPAL509032G02	£4470	Palit GeForce RTX 5090 GameRock 32GB GDDR7	Middlesbrough
